@@ -24,15 +24,16 @@ Governance, done properly, isn't a handbrake. It's the thing that lets an organi
 
 ### Featured builds
 
-The public end of the workshop — each repo is a working system, not a tutorial.
+The public end of the workshop: each repo is a working system with its evaluation published.
 
 | Repo | What it shows |
 |---|---|
-| [healthcare-rag-system](https://github.com/CloudAIX/healthcare-rag-system) | Production-grade RAG over the Australian Aged Care Quality Standards — hybrid retrieval, compliance-aware answers |
-| [ai-transformation-blueprint](https://github.com/CloudAIX/ai-transformation-blueprint) | AI Transformation Blueprint generator for Australian healthcare — maturity model to roadmap |
-| [Support-KB-Assistant](https://github.com/CloudAIX/Support-KB-Assistant) | RAG support assistant — hybrid retrieval, chat UI, human-escalation paths |
-| [voice-agent-starter](https://github.com/CloudAIX/voice-agent-starter) | Production voice-agent system prompts + configs for VAPI, Retell and friends |
-| [linkedin-intelligence](https://github.com/CloudAIX/linkedin-intelligence) | Analyze your own LinkedIn export to surface relationship insights |
+| [legal-help--eval](https://github.com/CloudAIX/legal-help--eval) | Evaluation harness for a legal-information assistant: safety router before any answer, cited answers, 40 graded cases, release gate of zero Unsafe (router off: 8 Unsafe) |
+| [healthcare-rag-system](https://github.com/CloudAIX/healthcare-rag-system) | RAG over the Aged Care Quality Standards: hybrid retrieval, evaluation across backends, FastAPI, tests |
+| [3f-it-support-agent](https://github.com/CloudAIX/3f-it-support-agent) | Voice support agent with a three-axis evaluation harness and an LLM judge calibrated against human labels |
+| [ai-governance-starter-kit](https://github.com/CloudAIX/ai-governance-starter-kit) | AI register, calculated risk tier and go-live gate, aligned to ISO/IEC 42001 and NIST AI RMF |
+| [referral-extractor](https://github.com/CloudAIX/referral-extractor) | Document extraction with per-field confidence, evidence grounding and human review |
+| [adm-readiness-method](https://github.com/CloudAIX/adm-readiness-method) | Scan of Australian privacy policies for automated-decision disclosure (APP 1.7-1.9) |
 
 ### What I work on
 
